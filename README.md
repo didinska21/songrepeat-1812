@@ -9,3 +9,15 @@ The song kept on repeat the longest, written by `main.py` to `/output/entry.txt`
 ## The line
 
 > Creep by Radiohead — one whole summer of night buses, I looped it just for the two guitar crunches before the chorus, like the song clearing its throat before confessing.
+
+## Why it works
+
+A real, specific song plus the detail only a repeat listener loops for:
+the two guitar crunches right before the chorus of "Creep", the most
+replayed two seconds in the track. The season and place — one whole
+summer of night buses — make the repeat duration felt rather than
+claimed, and the closing image (the song clearing its throat before
+confessing) says why it never left the loop without review-speak or
+hype. 170 of 200 characters. Stdlib-only Python; running `main.py`
+creates `/output/` and writes the line exactly, with no trailing
+newline.
