@@ -1,0 +1,11 @@
+# songrepeat-1812
+
+[![make.fun bounty](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63.svg)](https://make.fun/c/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/didinska21/songrepeat-1812/rank.svg)](https://make.fun/c/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/didinska21/songrepeat-1812/reward.svg)](https://make.fun/c/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+
+The song kept on repeat the longest, written by `main.py` to `/output/entry.txt`.
+
+## The line
+
+> Creep by Radiohead — one whole summer of night buses, I looped it just for the two guitar crunches before the chorus, like the song clearing its throat before confessing.
